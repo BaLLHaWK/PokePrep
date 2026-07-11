@@ -1,0 +1,24 @@
+{
+  "name": "pokeprep",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Repo for BaLLHaWKs PokePrep app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ballhawk/pokeprep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ballhawk/pokeprep/issues"
+  },
+  "homepage": "https://github.com/ballhawk/pokeprep#readme",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

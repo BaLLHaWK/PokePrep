@@ -1,0 +1,7 @@
+{
+  "name": "Pokemon Champions",
+  "description": "Pokemon Champions format with its own move and ruleset distinctions",
+  "restrictions": [],
+  "bannedMoves": [],
+  "notes": "To be populated with Champions-specific rules"
+}
